@@ -1,3 +1,5 @@
+[img src](https://d1m75rqqgidzqn.cloudfront.net/2019/11/OCT-31-ML-infographic2.jpg)
+
 Applications on Multi-Layer Perceptron
 
     Speech Recognition
